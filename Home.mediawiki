@@ -5,10 +5,9 @@
 | Nimblest Puplican is a learning environment.
 | Nimblest Puplican is a title created by rearranging the letters of the majoritiy of items in the learning environment.
 |-
-| ![Hardware Resources]([https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png])
+| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png]]
 | A diagram
 |-
 | &nbsp;
 | &nbsp;
 |}
-
