@@ -15,9 +15,9 @@
 | Ok, so what is Nimblest Puplican made up from?
 | Nagios, Monitoring, Backup, Lucene, Sphinx, Testing, Percona, phP, Learning, Capistrano, Ansible, ngiNx, and a couple of vowels thrown in.
 |-
-| Is that all?&nbsp; Couldn't you throw some more tech in this learning environment?
+| Is that all?&nbsp; Couldn't you throw some more tech?
 | Of course! there's Git/GitHub, Python, SQL, load balancing, failover, docker, kvm, and lots more
 |-
-| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png []]
+| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png ]]
 | A diagram
 |}
