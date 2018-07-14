@@ -21,7 +21,7 @@ Nagios, Monitoring, Backup, Lucene, Sphinx, Testing, Percona, phP, Learning, Cap
 | Is that all?&nbsp; Couldn't you throw some more tech in this learning environment?
 | Of course! there's Git/GitHub, Python, SQL, load balancing, failover, and lots more.
 |-
-| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png [1]]]
+| [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png]]
 | A diagram
 |}
 
