@@ -1,5 +1,5 @@
 
-&nbsp;
+= NimblestPuplican - A Learning Environment! =
 
 {| style="width: 500px" cellspacing="1" cellpadding="1" border="1"
 |-
@@ -19,9 +19,11 @@ Nagios, Monitoring, Backup, Lucene, Sphinx, Testing, Percona, phP, Learning, Cap
 
 |-
 | Is that all?&nbsp; Couldn't you throw some more tech in this learning environment?
-| Of course! there's Git/GitHub, Python, SQL, load balancing, failover, and lots more.
+| Of course! there's Git/GitHub, Python, SQL, load balancing, failover, docker, kvm, and lots more.
 |-
-| [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png]]
+| Why?
+| Interviewing for jobs, I realized I knew what most of these items did but wasn't versed in them.
+|-
+| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png [1]]]
 | A diagram
 |}
-
