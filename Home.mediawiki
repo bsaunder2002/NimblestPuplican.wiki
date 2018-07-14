@@ -1,13 +1,31 @@
-= Welcome to the NimblestPuplican wiki! =
+
+&nbsp;
 
 {| style="width: 500px" cellspacing="1" cellpadding="1" border="1"
 |-
 | Nimblest Puplican is a learning environment.
 | Nimblest Puplican is a title created by rearranging the letters of the majoritiy of items in the learning environment.
 |-
-| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png]]
-| A diagram
+| 
+&nbsp; What is a Puplican?
+
+It's an obsolete form of the word Publican?
+
+| 
+What is a publican?
+
+It's the owner of a pub!
+
 |-
-| &nbsp;
-| &nbsp;
+| Ok so what was Nimblest Puplican made up from?
+| 
+Nagios, Monitoring, Backup, Lucene, Sphinx, Testing, Percona, phP, Learning, Capistrano, Ansible, ngiNx, and a couple of vowels thrown in?
+
+|-
+| Is that all?&nbsp; Couldn't you throw some more tech in this learning environment?
+| Of course! there's Git/GitHub, Python, SQL, loadbalancing, failover, ...
+|-
+| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png [1]]]
+| A diagram
 |}
+
