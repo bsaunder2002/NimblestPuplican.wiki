@@ -24,6 +24,6 @@ Nagios, Monitoring, Backup, Lucene, Sphinx, Testing, Percona, phP, Learning, Cap
 | Why?
 | Interviewing for jobs, I realized I knew what most of these items did but wasn't versed in them.
 |-
-| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png [1]]]
+| &nbsp; [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png ]]
 | A diagram
 |}
