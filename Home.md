@@ -1,4 +1,3 @@
-
 = Welcome to the NimblestPuplican wiki! =
 
 {| style="width: 500px" cellspacing="1" cellpadding="1" border="1"
