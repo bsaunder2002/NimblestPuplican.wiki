@@ -19,9 +19,9 @@
 | Of course! there's Git/GitHub, Python, SQL, load balancing, failover, docker, kvm, and lots more
 |-
 | A diagram of the logical components
-|[[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/Logical_Component_Overview.png]]
+| [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/Logical_Component_Overview.png ]]
 |-
-|[[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png]]
-| A diagram
+| [[https://github.com/bsaunder2002/NiblestPuplican/blob/master/Diagrams/HardwareResources.png ]]
+| A diagram of hardware resources with which to setup this environment.
 |}
 
